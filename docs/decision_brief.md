@@ -31,7 +31,7 @@
 - **Hanya di Antar Jaya Surabaya:** Kilat Express dan Mitra Kirim di Surabaya stabil, dan on-time Antar Jaya di kota lain setara dengan courier partner lainnya
 - **Bandung cukup dipantau:** on-time turun ke 34% di minggu ke-5, lalu langsung normal lagi
 
-## 5. Recomendation: opsi (b), bertahap
+## 5. Recommendation: opsi (b), bertahap
 
 Alihkan sekitar setengah order Antar Jaya di Surabaya ke Kilat Express dan Mitra Kirim, setelah kapasitas keduanya dipastikan cukup. Sambil berjalan, tanyakan ke Antar Jaya apa yang berubah sejak minggu ke-8.
 **Setelah 4 minggu, cek ulang:** jika on-time Antar Jaya masih di bawah 68%, alihkan semua ordernya. Jika sudah kembali normal, pengalihan dihentikan. Selama itu, tahan pengalihan jika on-time mingguan Kilat Express di Surabaya turun di bawah 69% atau Mitra Kirim di bawah 64% (titik terendah mereka selama 13 minggu ini).
