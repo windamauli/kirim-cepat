@@ -14,7 +14,7 @@ Analisis on-time delivery Kirim Cepat periode 1 Juni – 30 Agustus 2026.
 - `docs/decision_brief.md`: keputusan, hasil, dan rekomendasi
 - `docs/data_dictionary.md`: penjelasan tiap kolom
 - `notebook/kirim_cepat_analysis.ipynb`: data validation, EDA, dan uji statistik
-- `data/kirim_cepat_delivery_events.csv`: data public untuk kebutuhan case study dari Revou
+- `data/kirim_cepat_delivery_events.csv`: data synthetic untuk kebutuhan case study dari Revou
 
 ## How to Run
 **Google Colab**
