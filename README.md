@@ -1,11 +1,13 @@
 # Case Study 1 - Kirim Cepat
 
 **Course** = Applied Data Science with AI - Revou x ITB
+
 **Name** = Winda Mauli Kristy
 
 Analisis on-time delivery Kirim Cepat periode 1 Juni – 30 Agustus 2026. 
 
 **Question**: apakah penurunan on-time di satu kota perlu ditindak, atau cukup dipantau?
+
 **Key findings:** on-time Antar Jaya di Surabaya turun dari 76.7% ke 36.7% sejak minggu ke-8 (20 Juli) dan belum pulih. Detailnya ada di `docs/decision_brief.md`
 
 ## Repository Contents
