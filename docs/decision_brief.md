@@ -33,8 +33,9 @@
 
 ## 5. Recommendation: opsi (b), bertahap
 
-Alihkan sekitar setengah order Antar Jaya di Surabaya ke Kilat Express dan Mitra Kirim, setelah kapasitas keduanya dipastikan cukup. Sambil berjalan, tanyakan ke Antar Jaya apa yang berubah sejak minggu ke-8.
-**Setelah 4 minggu, cek ulang:** jika on-time Antar Jaya masih di bawah 68%, alihkan semua ordernya. Jika sudah kembali normal, pengalihan dihentikan. Selama itu, tahan pengalihan jika on-time mingguan Kilat Express di Surabaya turun di bawah 69% atau Mitra Kirim di bawah 64% (titik terendah mereka selama 13 minggu ini).
+Alihkan sekitar setengah order Antar Jaya di Surabaya (sekitar 108 order per minggu) ke Kilat Express dan Mitra Kirim, setelah kapasitas keduanya dipastikan cukup. Sambil berjalan, tanyakan ke Antar Jaya apa yang berubah sejak minggu ke-8.
+
+**Setelah 4 minggu, cek ulang:** jika on-time Antar Jaya selama 4 minggu itu masih di bawah 68%, alihkan semua ordernya. Jika sudah 68% atau lebih, pengalihan dihentikan. Selama itu, tahan pengalihan jika on-time mingguan Kilat Express di Surabaya turun di bawah 69% atau Mitra Kirim di bawah 64% (titik terendah mereka selama 13 minggu ini).
 
 ## 6. Limitations
 
