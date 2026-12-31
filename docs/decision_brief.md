@@ -16,7 +16,7 @@
 - **Target metric:** On-time rate = order on-time / semua order yang punya delivery scan, dihitung per kota, courier partner, dan minggu
 - **On time:** paket sampai sebelum atau tepat pada jam yang dijanjikan (`actual_time <= promised_time`)
 - **Order without delivery scan (`actual_time` kosong):** tidak dihitung di on-time rate, tapi jumlahnya dilaporkan terpisah
-- **Weekly:** Senin–Minggu, berdasarkan `promised_time`
+- **Order week:** ditentukan dari `promised_time`, dengan 1 minggu dihitung dari hari Senin-Minggu
 
 ## 3. Cost of Error
 
